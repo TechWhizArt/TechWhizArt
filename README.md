@@ -5,18 +5,20 @@
 I’m a **B.Tech Computer Science student**, specializing in **AI and Machine Learning**. I love coding, making apps, and checking out the latest tech to build cool stuff!
 
 ## 💻 Tech Stack
-- **Programming Languages:** Java, C, Python, Kotlin  
-- **Web Development:** HTML, CSS, Javascript  
-- **App Development:** Android Studio (Java, Kotlin), XML, Jetpack Compose  
-- **Database & Backend:** PostgreSQL, MongoDB, MySQL  
-- **Version Control:** Git & GitHub  
+- **Programming Languages:** Java, C, Javascript
+- **Web Development:** HTML, CSS, Javascript, React
+- **BackEnd:** Spring, Spring Boot, Spring Data JPA, Spring Security, Spring Web
+- **Database:** PostgreSQL, MongoDB, MySQL
+- **Version Control:** Git & GitHub, GitKraken
+- **Tools & IDE:** VS Code, IntellJ IDEA CE
+- **Game Development:** Godot
 
 ## 🌱 Currently Learning
-I'm currently learning **Android Development** with **Kotlin & Jetpack Compose**.
+I'm currently learning Frontend with **React**, and Backend with **Spring Boot**
 
 
 ## 📌 Projects & Interests
-- 📱 Developing Android applications with modern UI/UX
+- 📱 Developing Scalable Web Applications with working backend
 
 
 ## 🚀 Languages & Tools
@@ -24,8 +26,6 @@ I'm currently learning **Android Development** with **Kotlin & Jetpack Compose**
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
